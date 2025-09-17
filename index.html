@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Freelancer Proposal Generator Free | Upwork PDF & PPTX Export</title>
+
+  <!-- ✅ SEO Meta -->
+  <meta name="description" content="Freelancer Proposal Generator Free - Create professional PDF and PPTX proposals with SEO-ready branding, Upwork export option, and animated design.">
+  <meta name="keywords" content="freelancer proposal generator free, upwork proposal export, seo proposal tool, proposal maker pdf pptx, freelancer cover letter generator">
+  <meta name="author" content="YourBrand">
+
+  <!-- ✅ Open Graph -->
+  <meta property="og:title" content="Freelancer Proposal Generator Free">
+  <meta property="og:description" content="Generate branded proposals with PDF & PPTX export. SEO ready, Upwork compatible.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/logo.png">
+  <meta property="og:url" content="https://yourdomain.com">
+
+  <!-- ✅ JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Freelancer Proposal Generator Free",
+    "operatingSystem": "Web",
+    "applicationCategory": "BusinessApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+
+  <!-- TailwindCSS CDN for modern UI -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Animate.css -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Hero Section -->
+  <header class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-16 text-center shadow-xl">
+    <img src="assets/logo.png" class="mx-auto w-20 animate__animated animate__bounceIn" alt="Logo">
+    <h1 class="text-4xl font-bold mt-4 animate__animated animate__fadeInDown">Freelancer Proposal Generator Free</h1>
+    <p class="mt-2 text-lg animate__animated animate__fadeInUp">Create branded proposals (PDF & PPTX) with SEO metadata and Upwork export option.</p>
+    <div class="mt-6">
+      <button onclick="scrollToTool()" class="px-6 py-3 bg-white text-blue-600 rounded-2xl shadow-md hover:scale-105 transition transform animate__animated animate__pulse animate__infinite">Start Now</button>
+    </div>
+  </header>
+
+  <!-- Tool Section -->
+  <main id="tool" class="max-w-4xl mx-auto p-6">
+    <section class="bg-white shadow-lg rounded-xl p-6 mt-10">
+      <h2 class="text-2xl font-bold text-blue-700 mb-4">Enter Client Job Description</h2>
+      <textarea id="jobInput" class="w-full border p-4 rounded-md" placeholder="Paste job description here..."></textarea>
+      <div class="mt-4 flex flex-wrap gap-4">
+        <button onclick="generateProposal()" class="btn">Generate Proposal</button>
+      </div>
+    </section>
+
+    <section id="proposalSection" class="hidden">
+      <div id="proposalContent" class="proposal-card mt-6"></div>
+
+      <div class="mt-4 flex flex-wrap gap-4">
+        <button onclick="downloadPDF('proposalContent','Proposal.pdf')" class="btn">Download PDF</button>
+        <button onclick="downloadPDF('upworkProposal','Upwork-Proposal.pdf')" class="btn">Export as Upwork PDF</button>
+        <button onclick="downloadPPTX()" class="btn">Export as PPTX Slides</button>
+      </div>
+    </section>
+
+    <!-- Hidden Upwork Proposal -->
+    <section id="upworkProposal" class="hidden proposal-card mt-6"></section>
+  </main>
+
+  <footer class="text-center text-gray-600 py-6">
+    © 2025 YourBrand | SEO Freelancer Proposal Generator
+  </footer>
+
+  <!-- Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/pptxgenjs@3.10.1/dist/pptxgen.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
